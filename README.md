@@ -60,12 +60,6 @@ Here are some of the live websites I have designed, developed, optimized, and ma
 
 ---
 
-### 📊 GitHub Stats
-
-![Kanwal's GitHub stats](https://github-readme-stats.vercel.app/api?username=kanwalyaseen8&show_icons=true&theme=radical)
-
----
-
 ### 📫 Connect with Me
 
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/kanwal-yaseen)
